@@ -14,6 +14,8 @@ Requires no extra dependencies aside from those bundled with ComfyUI portable.
 
 Hook an audio file to the audio input, and whatever you need of the outputs to where it needs to be hooked.
 
+This node has a different ID so it shouldn't interfere with the original node pack.
+
 ## Credits
 
 All credit goes to https://github.com/ryanontheinside.
